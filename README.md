@@ -4,8 +4,8 @@ an ai slop game made by an ai. for legal reasons inspired by the google no-inter
 
 ## Features
 a dino 
-running 
-various cacti 
+running,
+various cacti, 
 and more 
 ### Link
 https://yuvalph.github.io/Dino-run/
